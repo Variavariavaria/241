@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bwhywdfqno4fm"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_rj8w5"]
+
+[node name="Control" type="Control" unique_id=44435534]
+layout_mode = 3
+anchor_right = 0.549
+anchor_bottom = 0.55700004
+offset_right = -0.26617432
+offset_bottom = 0.15490723
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1293621639]
+material = SubResource("CanvasItemMaterial_rj8w5")
+layout_mode = 0
+offset_right = 636.0
+offset_bottom = 362.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel" unique_id=2021608942]
+layout_mode = 0
+offset_right = 632.1818
+offset_bottom = 324.0
+scroll_following = true
+vertical_alignment = 2
+
+[node name="LineEdit" type="LineEdit" parent="Panel" unique_id=738153]
+layout_mode = 0
+offset_top = 328.2105
+offset_right = 636.0
+offset_bottom = 362.0
