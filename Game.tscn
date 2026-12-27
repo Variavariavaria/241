@@ -35,7 +35,7 @@ spot_range = 11.666222
 spot_angle = 31.97784
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1097998317]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6789098, -3.4946833)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5306867, 0.09568143, -0.5528651)
 mesh = SubResource("BoxMesh_rj8w5")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=677261395]

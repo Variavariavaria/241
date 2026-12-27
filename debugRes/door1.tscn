@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bo1h0p23l1hoe"]
+
+[ext_resource type="PackedScene" uid="uid://bc3f2mr4pe7wr" path="res://mediumResource/DoorModel1.glb" id="1_16qbi"]
+
+[node name="blockbench_export" unique_id=564165953 instance=ExtResource("1_16qbi")]

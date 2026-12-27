@@ -5,6 +5,22 @@
     {
       "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\world\\worldloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:world\\worldloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\world\\worldclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:world\\worldclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\world\\worldfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:world\\worldfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\tileitem\\tileloot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:tileitem\\tileloot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +30,64 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TileLoot.cs",
+              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\TileLoot.cs",
+              "RelativeDocumentMoniker": "TileItem\\TileLoot.cs",
+              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\TileLoot.cs",
+              "RelativeToolTip": "TileItem\\TileLoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T11:14:37.815Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorldLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldLoader.cs",
+              "RelativeDocumentMoniker": "World\\WorldLoader.cs",
+              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldLoader.cs",
+              "RelativeToolTip": "World\\WorldLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T08:38:54.41Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WorldClass.cs",
+              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldClass.cs",
+              "RelativeDocumentMoniker": "World\\WorldClass.cs",
+              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldClass.cs",
+              "RelativeToolTip": "World\\WorldClass.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAYwHwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T05:51:29.183Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorldFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldFactory.cs",
+              "RelativeDocumentMoniker": "World\\WorldFactory.cs",
+              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldFactory.cs",
+              "RelativeToolTip": "World\\WorldFactory.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAowGcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T05:51:19.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +96,7 @@
               "RelativeDocumentMoniker": "Core.cs",
               "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\Core.cs",
               "RelativeToolTip": "Core.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-26T12:39:16.222Z",
               "EditorCaption": "",

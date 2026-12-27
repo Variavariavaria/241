@@ -28,32 +28,58 @@ namespace ZAI.World
 		public TileContent GetCell(int x, int y)
 		{
 			ConsoleInstance.Instance.Log("attempting to access cell at (" + x + ", " + y + ")...");
-            if (x < 0 || x >= width || y < 0 || y >= height)
-            {
-                ConsoleInstance.Instance.LogError($"Coordinates ({x}, {y}): Out of bounds");
-                return null;
-            }
-            ConsoleInstance.Instance.Log("...successful");
-            return _worldtiles[x, y];
-        }
+			if (x < 0 || x >= width || y < 0 || y >= height)
+			{
+				ConsoleInstance.Instance.LogError($"Coordinates ({x}, {y}): Out of bounds");
+				return null;
+			}
+			ConsoleInstance.Instance.Log("...successful");
+			return _worldtiles[x, y];
+		}
 		public void SetCell(int x, int y, TileContent content)
-        {
-            ConsoleInstance.Instance.Log("attempting to set cell at (" + x + ", " + y + ")...");
-            if (x < 0 || x >= width || y < 0 || y >= height)
-            {
-                ConsoleInstance.Instance.LogError($"Coordinates ({x}, {y}): Out of bounds");
-                return;
-            }
-            _worldtiles[x, y] = content;
-            ConsoleInstance.Instance.Log("...successful");
-        }
-        public WallContent GetEdge(Vector2I a, Vector2I b)
+		{
+			ConsoleInstance.Instance.Log("attempting to set cell at (" + x + ", " + y + ")...");
+			if (x < 0 || x >= width || y < 0 || y >= height)
+			{
+				ConsoleInstance.Instance.LogError($"Coordinates ({x}, {y}): Out of bounds");
+				return;
+			}
+			_worldtiles[x, y] = content;
+			ConsoleInstance.Instance.Log("...successful");
+		}
+		public WallContent GetEdge(Vector2I a, Vector2I b)
 		{
 			ConsoleInstance.Instance.Log("attempting to access wall between (" + a + ") and (" + b + ")");
 			if (!AreAdjacent(a, b)) ConsoleInstance.Instance.LogError($"Cells ({a}), ({b}) are not adjacent");
 			if (a.X == b.X) return _horizontalWalls[a.X, Math.Max(a.Y, b.Y)];
 			ConsoleInstance.Instance.Log("Accessing vertical wall between (" + a + ") and (" + b + ") was successful");
 			return _verticalWalls[Math.Max(a.X, b.X), a.Y];
+		}
+
+		public WallContent GetEdgeAlternative(bool isVertical, int x, int y)
+		{
+			WallContent item;
+			if (isVertical)
+			{
+				item = _verticalWalls[x, y];
+
+			}
+			else
+			{
+				item = _horizontalWalls[x, y];
+			}
+			return item;
+		}
+		public void SetEdge(bool isVertical, int x, int y, WallContent wallcontent)
+		{
+			if (isVertical)
+			{
+				_verticalWalls[x, y] = wallcontent;
+			}
+			else
+			{
+				_horizontalWalls[x, y] = wallcontent;
+			}
 		}
 		public bool CanMove(Vector2I from, Vector2I to)
 		{
@@ -72,18 +98,19 @@ namespace ZAI.World
 		public List<iTileItem> _TileItems { get; set; }
 		public bool _revealed { get; set; }
 		public TileContent(Node3D model, List<iTileItem> tileItems)
-        {
-            tileModel = model;
-            _TileItems = tileItems;
-            _revealed = false;
-            ConsoleInstance.Instance.Log("TileContent initialized with model: " + model + ", items count: " + tileItems.Count + ", revealed: " + _revealed);
-        }
-    }
+		{
+			tileModel = model;
+			_TileItems = tileItems;
+			_revealed = false;
+			ConsoleInstance.Instance.Log("TileContent initialized with model: " + model + ", items count: " + tileItems.Count + ", revealed: " + _revealed);
+		}
+	}
 	public struct WallContent
 	{
+		public Node3D wallModel;
 		public WallType WallType { get; }
 		public bool barricadable => WallType is WallType.Door or WallType.Window or WallType.Breach;
-		public bool barricaded { get; set; }
+		private bool barricaded { get; set; }
 		public bool IsPassable => !barricaded && WallType switch
 		{
 			WallType.Solid => false,
@@ -91,13 +118,29 @@ namespace ZAI.World
 			WallType.Door => true,
 			WallType.Window => true,
 			WallType.Breach => true,
-			_ => false,
+			WallType.Escape => true,
+			WallType.None => true,
+			_ => false
 		};
-		public WallContent(WallType wallType)
+		public WallContent(Node3D model, WallType wallType)
 		{
+			wallModel = model;
 			barricaded = false;
 			WallType = wallType;
 			ConsoleInstance.Instance.Log("WallContent initialized with type: " + wallType);
+		}
+
+		public void Barricade()
+		{
+			if (barricadable)
+			{
+				barricaded = true;
+				ConsoleInstance.Instance.Log("Wall barricaded");
+			}
+			else
+			{
+				ConsoleInstance.Instance.LogError("Attempted to barricade a non-barricadable wall");
+			}
 		}
 	}
 	public enum WallType
@@ -107,6 +150,7 @@ namespace ZAI.World
 		Window,
 		Breach,
 		Fence,
-		Escape
+		Escape,
+		None
 	}
 }

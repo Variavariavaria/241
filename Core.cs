@@ -19,18 +19,16 @@ namespace ZAI
         public override void _Ready()
 		{
             worldFactoryInstance = new WorldFactory();
-            WorldBase newWorld = worldFactoryInstance.CreateWorld_Debug1(10, 10);
-            
-			LoaderInstance = new WorldLoader();
-			this.AddChild(LoaderInstance);
+            LoaderInstance = new WorldLoader();
+            this.AddChild(LoaderInstance);
+            entityInstance = new Entities();
+            this.AddChild(entityInstance);
+            itemLoadInstance = new ItemLoader();
+            this.AddChild(itemLoadInstance);
+
+            WorldBase newWorld = worldFactoryInstance.CreateWorld_Debug1(100, 100);
 			LoaderInstance.LoadWorld(newWorld);
-
-			entityInstance = new Entities();
-			this.AddChild(entityInstance);
 			entityInstance.LoadEntities();
-
-			itemLoadInstance = new ItemLoader();
-			this.AddChild(itemLoadInstance);
 			itemLoadInstance.summonItem(entityInstance.DebugUnit1, newWorld, 3, 3);
         }
 	}

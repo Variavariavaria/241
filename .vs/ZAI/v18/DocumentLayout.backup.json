@@ -3,44 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\Lernoff\\Documents\\zai\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\consolemodule\\ingameconsole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:consolemodule\\ingameconsole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\debuguielements\\debugcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:debuguielements\\debugcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\consolemodule\\consoleinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:consolemodule\\consoleinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\tileitem\\itileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:tileitem\\itileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\tileitem\\tileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:tileitem\\tileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\tileitem\\tileloot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:tileitem\\tileloot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\world\\worldclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:world\\worldclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\world\\worldfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:world\\worldfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|c:\\users\\lernoff\\documents\\zai\\world\\worldloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB37A433-C288-413D-BCC0-E19E8A634806}|ZAI.csproj|solutionrelative:world\\worldloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,139 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "WorldLoader.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldLoader.cs",
-              "RelativeDocumentMoniker": "World\\WorldLoader.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldLoader.cs",
-              "RelativeToolTip": "World\\WorldLoader.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T14:51:07.783Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DebugCam.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\DebugUiElements\\DebugCam.cs",
-              "RelativeDocumentMoniker": "DebugUiElements\\DebugCam.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\DebugUiElements\\DebugCam.cs",
-              "RelativeToolTip": "DebugUiElements\\DebugCam.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAswGMAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T09:10:16.973Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ConsoleInstance.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\ConsoleModule\\ConsoleInstance.cs",
-              "RelativeDocumentMoniker": "ConsoleModule\\ConsoleInstance.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\ConsoleModule\\ConsoleInstance.cs",
-              "RelativeToolTip": "ConsoleModule\\ConsoleInstance.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T08:07:03.312Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Core.cs",
               "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\Core.cs",
               "RelativeDocumentMoniker": "Core.cs",
               "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\Core.cs",
               "RelativeToolTip": "Core.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T07:01:18.299Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "WorldFactory.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldFactory.cs",
-              "RelativeDocumentMoniker": "World\\WorldFactory.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldFactory.cs",
-              "RelativeToolTip": "World\\WorldFactory.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T04:55:34.073Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "TileLoot.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\TileLoot.cs",
-              "RelativeDocumentMoniker": "TileItem\\TileLoot.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\TileLoot.cs",
-              "RelativeToolTip": "TileItem\\TileLoot.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T04:54:02.803Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "iTileItem.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\iTileItem.cs",
-              "RelativeDocumentMoniker": "TileItem\\iTileItem.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\iTileItem.cs",
-              "RelativeToolTip": "TileItem\\iTileItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T04:53:59.629Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TileEntity.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\TileEntity.cs",
-              "RelativeDocumentMoniker": "TileItem\\TileEntity.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\TileItem\\TileEntity.cs",
-              "RelativeToolTip": "TileItem\\TileEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T00:34:05.387Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "WorldClass.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldClass.cs",
-              "RelativeDocumentMoniker": "World\\WorldClass.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\World\\WorldClass.cs",
-              "RelativeToolTip": "World\\WorldClass.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAIwAsAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T00:32:56.17Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "InGameConsole.cs",
-              "DocumentMoniker": "C:\\Users\\Lernoff\\Documents\\zai\\ConsoleModule\\InGameConsole.cs",
-              "RelativeDocumentMoniker": "ConsoleModule\\InGameConsole.cs",
-              "ToolTip": "C:\\Users\\Lernoff\\Documents\\zai\\ConsoleModule\\InGameConsole.cs",
-              "RelativeToolTip": "ConsoleModule\\InGameConsole.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDYAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T00:32:25.955Z",
+              "WhenOpened": "2026-12-26T12:39:16.222Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b51xjtw3dqmv5"]
+
+[ext_resource type="PackedScene" uid="uid://b2krouthuttwr" path="res://mediumResource/BrickWindowModel.glb" id="1_pg4rq"]
+
+[node name="blockbench_export" unique_id=1148758875 instance=ExtResource("1_pg4rq")]

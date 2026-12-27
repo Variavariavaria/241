@@ -11,7 +11,7 @@ namespace ZAI.World
 {
     internal partial class WorldLoader : Node3D //make sure this script is applied to a Node3D in the scene tree, or change the base class accordingly
     {
-        private float tileSize = 1.3f; // Adjust this value based on your tile size in the 3D world
+        private float tileSize = 1.375f; // Adjust this value based on your tile size in the 3D world
         public void LoadWorld(WorldBase world)
         {
             ConsoleInstance.Instance.Log("Loading world...");
@@ -47,6 +47,30 @@ namespace ZAI.World
                     {
                         ConsoleInstance.Instance.LogError("No tile content or model found at: " + x + ", " + y);
                     }
+                }
+            }
+
+            for (int x = 0; x < world.width+1; x++)
+            {
+                for (int y = 0; y < world.height; y++)
+                {
+                    WallContent edge = world.GetEdgeAlternative(true, x, y);
+                    Node3D modelInstance = edge.wallModel.Duplicate() as Node3D;
+                    modelInstance.Position = new Vector3((x - 0.5f) * tileSize, 0, (y) * tileSize);
+                    modelInstance.RotationDegrees = new Vector3(0, 90, 0);
+                    AddChild(modelInstance);
+                }
+            }
+
+            for (int x = 0; x < world.width; x++)
+            {
+                for (int y = 0; y < world.height+1; y++)
+                {
+                    WallContent edge = world.GetEdgeAlternative(false, x, y);
+                    Node3D modelInstance = edge.wallModel.Duplicate() as Node3D;
+                    modelInstance.Position = new Vector3((x) * tileSize, 0, (y - 0.5f) * tileSize);
+                    modelInstance.RotationDegrees = new Vector3(0, 0, 0);
+                    AddChild(modelInstance);
                 }
             }
             ConsoleInstance.Instance.Log("World finished loading.");
